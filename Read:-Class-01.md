@@ -1,4 +1,4 @@
-- Googles V8: this is an open source high performing JavaScript and WebAssembly engine. Written in C++ It is used in Chrome and in Node.js, among others. This engine operates on all up to date Mac, Windows and Liunx systems.
+-Googles V8: this is an open source high performing JavaScript and WebAssembly engine. Written in C++ It is used in Chrome and in Node.js, among others. This engine operates on all up to date Mac, Windows and Liunx systems.
 
 -TTD in JS: Why is it important? 
 * It puts you in a corner and makes you think about how to work through a problem. If you can spend the time think ing about the problem at hand first, then solving the problem will become much easier. 
