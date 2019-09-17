@@ -5,4 +5,4 @@
 * When issues do arrive, you will have a much easier time tracking down the problem in order to fix the bugs you need to. 
 * Breaking the code down to smaller tests can have a result of making the code a lot more fun to do, like little puzzle you need to solve each time. 
 
-- Travis CI: Travis keeps us all honest, tests our application to let us know if it will work or not, using Travis is an important tool to having a successful product. 
+-Travis CI: Travis keeps us all honest, tests our application to let us know if it will work or not, using Travis is an important tool to having a successful product. 
