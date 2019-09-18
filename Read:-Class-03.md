@@ -1,0 +1,5 @@
+-Callbacks: 
+*In JavaScript functions are objects, and because of this, functions can take other functions as arguments. Callbacks are these functions that are being passed as arguments. So Callbacks are functions that are used after another function. In the world of Node.js these callbacks are the veins of the system. 
+
+-Async functions in JavaScript: 
+*An async function can have an "await" expression that pauses the execution of the async function and waits for the passed Promise's resolution, and then resumes the async function's execution and evaluates as the resolved value. The await keyword is only valid inside async functions. If you use it outside of an async function's body, you will get a SyntaxError. Note that while the async function is paused, the calling function continues running.
