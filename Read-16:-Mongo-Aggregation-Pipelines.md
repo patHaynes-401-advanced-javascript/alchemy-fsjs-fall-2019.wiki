@@ -1,7 +1,7 @@
 # aggregate() Method
 
 
-    This method is sweet! Just like we learned how to search and filter information in SQL databases, this method allows us to write out similar filter requests for NoSQL databases. 
+* This method is sweet! Just like we learned how to search and filter information in SQL databases, this method allows us to write out similar filter requests for NoSQL databases. 
 
 ## Aggregation Pipeline
 
