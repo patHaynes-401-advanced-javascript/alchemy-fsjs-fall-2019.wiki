@@ -1,0 +1,3 @@
+# RABC
+
+* RABC stands for role access basic control. In order to help secure a companies information this system (which has been around since the 70s) is implemented in order to control the amount of information a user or employee has access to with in a system. Each person can be given x amount of access and only the owner has the control to add/delete new users. This limits the amount of holes in a system for hackers to break into. 
