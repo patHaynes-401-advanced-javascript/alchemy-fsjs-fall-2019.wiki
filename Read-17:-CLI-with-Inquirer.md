@@ -1,3 +1,3 @@
 # CLI with Inquirer
 
-* CLI with Inquirer lets you create bootstrap applications in order to mainstream your work.
+* CLI with Inquirer is a node JS terminal editor, so there is a user interface for the terminal that connects to your backend. 
