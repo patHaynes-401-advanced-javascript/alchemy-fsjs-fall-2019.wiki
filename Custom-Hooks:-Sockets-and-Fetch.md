@@ -1,0 +1,1 @@
+Custom hooks allows you to extract component logic into reusable functions. Custom Hooks offer the flexibility of sharing logic that wasn’t possible in React components before. You can write custom Hooks that cover a wide range of use cases like form handling, animation, declarative subscriptions, timers, and more.
