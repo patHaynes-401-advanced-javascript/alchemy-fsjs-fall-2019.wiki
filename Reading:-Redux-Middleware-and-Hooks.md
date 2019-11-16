@@ -1,0 +1,3 @@
+* Redux Middleware: Redux middleware solves different problems than Express, but in a similar way. It provides a third-party extension point between dispatching an action, and the moment it reaches the reducer. Redux middleware is used for logging, crash reporting, talking to an asynchronous API, routing, ect. ect. 
+
+* Redux Hooks: Redux hooks are a way around using "connect" by importing useSelector(). The selector is the same as using mapStateToProps argument to connect. The selector will be called with the entire Redux store state as its only argument. The selector will be run whenever the function component renders. useSelector() will also subscribe to the Redux store, and run your selector whenever an action is dispatched.
